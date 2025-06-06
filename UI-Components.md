@@ -20,13 +20,13 @@ Checkbox, Chips, Date pickers :arrows_counterclockwise:, Menus, Radio button :ar
 ## Other 
 ### Widget 
 [Glance](https://developer.android.com/codelabs/glance?hl=en#0) :arrows_counterclockwise:
-## Images
+### Images
 * [Photo picker](https://developer.android.com/training/data-storage/shared/photopicker) to let the user pick an image for the subtopic
 * [AsyncImage](https://developer.android.com/develop/ui/compose/graphics/images/loading) to load images from the file storage
 ### Accessibility
 * [TalkBack](https://developer.android.com/guide/topics/ui/accessibility/testing#talkback) :arrows_counterclockwise:
 
-## Navigation 
+### Navigation 
 [Navigation controller](https://developer.android.com/guide/navigation/navcontroller), [Navigation graph](https://developer.android.com/guide/navigation/design), [Navigation to destinations](https://developer.android.com/guide/navigation/use-graph/navigate), [NavigationSuiteScaffold](https://developer.android.com/develop/ui/compose/layouts/adaptive/build-adaptive-navigation), [Nested graph](https://developer.android.com/guide/navigation/design/nested-graphs)
 
 
