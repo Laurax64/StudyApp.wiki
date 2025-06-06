@@ -10,4 +10,12 @@
 * State flows in only one direction.
 * The events that modify the data flow in the opposite direction.
   
-### [Modularization](https://developer.android.com/topic/modularization) :arrows_counterclockwise:
+## [Modularization](https://developer.android.com/topic/modularization) :arrows_counterclockwise:
+
+## Dependency Injection 
+### [Hilt](https://developer.android.com/training/dependency-injection/hilt-android?hl=en)
+For non-assisted dependency injection
+### [Dagger](https://developer.android.com/training/dependency-injection/dagger-android#assisted-injection) 
+For assisted dependency injection :arrows_counterclockwise:
+## Data Storage 
+[Room](https://developer.android.com/training/data-storage/room?hl=en)
