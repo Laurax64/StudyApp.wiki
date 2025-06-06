@@ -13,5 +13,3 @@
 
 ### [SharedFlow](https://developer.android.com/kotlin/flow/stateflow-and-sharedflow#sharedflow)
 * Configurable generalization of StateFlow 
-
-### [SavedState] https://developer.android.com/topic/libraries/architecture/viewmodel/viewmodel-savedstate#savedstatehandle
