@@ -1,7 +1,9 @@
 ## Flow APIs
-### [Observable](https://developer.android.com/topic/libraries/data-binding/observability#observable_fields)
 
 ### [Flow](https://developer.android.com/kotlin/flow#jetpack)
+* A type that can emit multiple values sequentially
+* A terminal operator like collect is needed to trigger the flow to start listening for values
+
 ### [LiveData](https://developer.android.com/topic/libraries/architecture/livedata)
 * Observable data holder class
 * Only updates app component observers that are in an active lifecycle state
