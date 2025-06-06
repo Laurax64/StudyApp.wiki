@@ -36,18 +36,6 @@ AsyncImage composable to load images from the file storage
  -  [Navigation to destinations](https://developer.android.com/guide/navigation/use-graph/navigate)
  -  [NavigationSuiteScaffold](https://developer.android.com/develop/ui/compose/layouts/adaptive/build-adaptive-navigation)
  -  [Nested graph](https://developer.android.com/guide/navigation/design/nested-graphs)
-## Dependency Injection 
-### [Hilt](https://developer.android.com/training/dependency-injection/hilt-android?hl=en)
-For non-assisted dependency injection
-### [Dagger](https://developer.android.com/training/dependency-injection/dagger-android#assisted-injection) 
-For assisted dependency injection :arrows_counterclockwise:
-## Data Storage 
-[Room](https://developer.android.com/training/data-storage/room?hl=en)
-## States :arrows_counterclockwise:
-
-## [Play Feature Delivery](https://developer.android.com/guide/playcore/feature-delivery) :arrows_counterclockwise:
 
 
-## Code Style :arrows_counterclockwise:
 
-## Testing :arrows_counterclockwise:
