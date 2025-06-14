@@ -15,7 +15,6 @@
 ### Dependency Injection 
 * [Hilt](https://developer.android.com/training/dependency-injection/hilt-android?hl=en) for non-assisted dependency injection
 * [Dagger](https://developer.android.com/training/dependency-injection/dagger-android#assisted-injection) for assisted dependency injection :arrows_counterclockwise:
-### Data Storage 
-* [Room](https://developer.android.com/training/data-storage/room?hl=en)
+
 
 
