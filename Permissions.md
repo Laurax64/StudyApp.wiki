@@ -1,4 +1,4 @@
-### [Types of permissions](https://developer.android.com/guide/topics/permissions/overview#types)
+### [Types of permissions](https://developer.android.com/guide/topics/permissions/overview#types) 
 * Install-time permissions
 * Runtime permissions
 * Special permissions
