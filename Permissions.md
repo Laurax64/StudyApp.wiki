@@ -1,1 +1,1 @@
-https://developer.android.com/guide/topics/permissions/overview
+[Access other apps' media files](https://developer.android.com/training/data-storage/shared/media#access-other-apps-files)
