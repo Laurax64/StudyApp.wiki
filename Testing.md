@@ -13,7 +13,7 @@
 ### Application tests
 * [UI behavior test](https://developer.android.com/training/testing/ui-tests/behavior) running on [Robolectric](https://developer.android.com/training/testing/local-tests/robolectric) :arrows_counterclockwise:
 
-### Release candidate tests :arrows_counterclockwise:
+### Release candidate tests
 * End-to-end [Compose UI behavior test](https://developer.android.com/develop/ui/compose/testing) running on device :arrows_counterclockwise:
 
 ## [Continuous Integration](https://developer.android.com/training/testing/continuous-integration) 
