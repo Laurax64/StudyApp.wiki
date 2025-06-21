@@ -33,11 +33,14 @@ This is not a problem for small code bases, but the code base of StudyApp is exp
 ### By feature
 #### High cohesion ✅ 
 #### Low coupling ❌  
-For example in StudyApp most screens and therefore most potential [feature modules](https://developer.android.com/topic/modularization/patterns#feature-modules) depend on the subtopics-database. To avoid redundancy they would need to depend on each other. 
+For example, in StudyApp most screens and therefore most potential [feature modules](https://developer.android.com/topic/modularization/patterns#feature-modules) depend on the subtopics-database. To avoid redundancy, they would need to depend on each other. 
 
 ### By feature and layer
 #### High cohesion ✅ 
 #### Low coupling  ✅ 
+## [Centralized configuration](https://developer.android.com/topic/modularization/patterns#consistent-configuration)
+### Version catalog
+### Convention plugins
 
 
 
