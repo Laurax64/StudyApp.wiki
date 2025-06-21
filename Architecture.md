@@ -14,7 +14,7 @@
 * [Hilt](https://developer.android.com/training/dependency-injection/hilt-android?hl=en) for non-assisted dependency injection
 * [Dagger](https://developer.android.com/training/dependency-injection/dagger-android#assisted-injection) for assisted dependency injection :arrows_counterclockwise:
 
-# [Modularization](https://developer.android.com/topic/modularization)
+# [Modularization](https://developer.android.com/topic/modularization) :arrows_counterclockwise:
 ## [High cohesion and low coupling principle](https://developer.android.com/topic/modularization/patterns#cohesion-coupling)
 ### High cohesion
 Modules should comprise a collection of code that acts as a system. They should have clearly defined responsibilities and stay within boundaries of certain domain knowledge. Consider a sample e-book application. It might be inappropriate to mix book and payment related code together in the same module, as they are two different functional domains.
