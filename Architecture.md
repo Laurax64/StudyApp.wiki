@@ -38,9 +38,14 @@ For example, in StudyApp most screens and therefore most potential [feature modu
 ### By feature and layer
 #### High cohesion ✅ 
 #### Low coupling  ✅ 
+#### Example 
+[Now in Android modularization learning journey](https://github.com/android/nowinandroid/blob/main/docs/ModularizationLearningJourney.md)
+
 ## [Centralized configuration](https://developer.android.com/topic/modularization/patterns#consistent-configuration)
 ### Version catalog
 ### Convention plugins
+
+
 
 
 
