@@ -44,6 +44,7 @@ For example, in StudyApp most screens and therefore most potential [feature modu
 ## [Centralized configuration](https://developer.android.com/topic/modularization/patterns#consistent-configuration)
 ### Version catalog
 ### Convention plugins
+https://developer.android.com/build/dependencies
 
 
 
