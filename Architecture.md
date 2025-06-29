@@ -42,9 +42,10 @@ For example, in StudyApp most screens and therefore most potential [feature modu
 [Now in Android modularization learning journey](https://github.com/android/nowinandroid/blob/main/docs/ModularizationLearningJourney.md)
 
 ## [Centralized configuration](https://developer.android.com/topic/modularization/patterns#consistent-configuration)
-### Version catalog
-### Convention plugins
-https://developer.android.com/build/dependencies
+### Version catalog (By default)
+libs.version.toml
+### [Convention plugins](https://docs.gradle.org/current/samples/sample_convention_plugins.html)
+
 
 
 
