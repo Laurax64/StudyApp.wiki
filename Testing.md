@@ -1,7 +1,7 @@
 ## [Test infrastructure](https://developer.android.com/training/testing/fundamentals/strategies#test_infrastructure)
 
 ### Unit tests
-* [Local JVM unit test](https://developer.android.com/training/testing/local-tests) :arrows_counterclockwise:
+* [Local JVM unit test](https://developer.android.com/training/testing/local-tests)
 
 ### Component tests 
 * [UI behavior test](https://developer.android.com/training/testing/ui-tests/behavior) running on [Robolectric](https://developer.android.com/training/testing/local-tests/robolectric) :arrows_counterclockwise:
