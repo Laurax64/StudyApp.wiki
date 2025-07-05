@@ -4,7 +4,7 @@
 * [Local JVM unit test](https://developer.android.com/training/testing/local-tests)
 
 ### Component tests 
-* [UI behavior test](https://developer.android.com/training/testing/ui-tests/behavior) running on [Robolectric](https://developer.android.com/training/testing/local-tests/robolectric) :arrows_counterclockwise:
+* [UI behavior test](https://developer.android.com/training/testing/ui-tests/behavior) with Jetpack Compose :arrows_counterclockwise:
 * [Compose Preview Screenshot test](https://developer.android.com/studio/preview/compose-screenshot-testing) :arrows_counterclockwise:
 
 ### Feature tests
