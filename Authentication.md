@@ -5,9 +5,16 @@ https://developer.android.com/identity/autofill/credential-manager-autofill
 ## Options :arrows_counterclockwise:
 ### Google
 https://developer.android.com/identity/sign-in/credential-manager-siwg
-### Microsoft
-### Apple
 ### Biometrics
-### X
-### Facebook
 ### Mobile phone number
+
+***
+
+### Microsoft
+Not currently planned due to insufficient official documentation for Android implementation. Most users do not require this feature.
+### Apple
+Not currently planned due to insufficient official documentation for Android implementation. Most users do not require this feature.
+### X
+Not currently planned due to insufficient official documentation for Android implementation. Most users do not require this feature.
+### Facebook
+Not currently planned due to insufficient official documentation for Android implementation. Most users do not require this feature.
