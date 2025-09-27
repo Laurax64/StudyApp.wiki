@@ -17,4 +17,4 @@
 * End-to-end [Compose UI behavior test](https://developer.android.com/develop/ui/compose/testing) running on device :arrows_counterclockwise:
 
 ## [Continuous Integration](https://developer.android.com/training/testing/continuous-integration) 
-### Advanced CI system that automatically tests the app :arrows_counterclockwise:
+### Advanced CI system that automatically tests the app 
