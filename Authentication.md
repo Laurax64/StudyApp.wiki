@@ -6,7 +6,7 @@ https://developer.android.com/identity/autofill/credential-manager-autofill
 ### Google
 https://developer.android.com/identity/sign-in/credential-manager-siwg
 ### Email and password
-https://developer.android.com/design/ui/mobile/guides/patterns/passkeys
 ### Passkeys
+https://developer.android.com/design/ui/mobile/guides/patterns/passkeys
 ### Phone number
 
